@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>바이오 키워드 리포트 (2026-12-18 / 2026-12-17)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Malgun Gothic', sans-serif; background: #f4f6f9; color: #222; }
+  .top-bar { background: #1a3a5c; color: #fff; padding: 10px 24px; font-size: 12px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; position: sticky; top: 0; z-index: 100; }
+  .top-bar .logo { font-size: 15px; font-weight: bold; color: #7ecfff; margin-right: 8px; }
+  .top-bar .meta { color: #aac; }
+  .top-bar .src-count { font-size: 11px; color: #cce; }
+  .top-bar .links { display: flex; gap: 8px; flex-wrap: wrap; }
+  .status-banner { padding: 10px 24px; font-size: 13px; font-weight: bold; text-align: center; }
+  .status-fresh { background: #e6f4ea; color: #1a7a3c; border-bottom: 2px solid #a8d5b5; }
+  .status-stale  { background: #fff3e0; color: #b34d00; border-bottom: 2px solid #ffcc80; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 24px 20px; }
+  .section-title { font-size: 20px; color: #1a3a5c; border-left: 5px solid #0077cc; padding-left: 12px; margin: 32px 0 16px; }
+  .card { background: #fff; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 20px; }
+  .card-today { border-left: 4px solid #0077cc; }
+  .card-old { border-left: 4px solid #ddd; opacity: 0.85; }
+  .card-header { padding: 12px 20px 8px; border-bottom: 1px solid #eee; }
+  .card-header h2 { font-size: 17px; line-height: 1.5; }
+  .card-header h2 a { color: #1a3a5c; text-decoration: none; }
+  .card-header h2 a:hover { text-decoration: underline; }
+  .date { font-size: 12px; color: #888; margin-top: 4px; display: block; }
+  .card-body { padding: 16px 20px; font-size: 14px; line-height: 1.9; color: #333; }
+  .card-body h4 { font-size: 16px; font-weight: bold; color: #333; background: #f0f4f8; border-left: 4px solid #0077cc; padding: 10px 16px; margin: 0 0 12px; line-height: 1.8; }
+  .card-body p { margin-bottom: 12px; white-space: pre-line; }
+  .card-body img { max-width: 100%; height: auto; margin: 8px 0; }
+  .card-footer { padding: 10px 20px; background: #f8f9fb; font-size: 13px; border-radius: 0 0 8px 8px; }
+  .card-footer a { color: #0077cc; text-decoration: none; }
+  .badge { font-size: 11px; padding: 2px 7px; border-radius: 10px; margin-right: 4px; vertical-align: middle; font-weight: bold; }
+  .new-badge { background: #0077cc; color: #fff; }
+  .event-badge { background: #e3f2fd; color: #1565c0; border: 1px solid #90caf9; }
+  .date-divider { text-align: center; color: #aaa; font-size: 12px; margin: 8px 0 20px; letter-spacing: 2px; }
+  mark { background: #ffff00; padding: 0 2px; font-style: normal; }
+  .paid { color: #999; font-style: italic; }
+  .no-articles { color: #999; font-size: 14px; padding: 20px; }
+  .also-in { margin-bottom: 6px; padding: 5px 10px; background: #fffbe6; border-left: 3px solid #f5a623; font-size: 12px; color: #666; border-radius: 3px; }
+</style>
+</head>
+<body>
+<div id="top" class="top-bar">
+  <span class="logo">바이오 뉴스</span>
+  <span class="meta">2026-12-18 / 2026-12-17 &nbsp;|&nbsp; 전체 13건 + 경쟁동향 2건</span>
+  <span class="src-count">BioSpectator 3건 &nbsp;|&nbsp; 더바이오 4건 &nbsp;|&nbsp; 파마타임즈 1건 &nbsp;|&nbsp; 바이오타임즈 5건</span>
+  <div class="links"><a href="#" onclick="var el=document.getElementById('kw-0');if(el){el.scrollIntoView({behavior:'smooth'});};return false;" style="color:#fff;text-decoration:none;font-size:13px;">DA-1726 (2건)</a> &nbsp;|&nbsp; <a href="#" onclick="var el=document.getElementById('kw-1');if(el){el.scrollIntoView({behavior:'smooth'});};return false;" style="color:#fff;text-decoration:none;font-size:13px;">에페글레나타이드 (2건)</a> &nbsp;|&nbsp; <a href="#" onclick="var el=document.getElementById('kw-2');if(el){el.scrollIntoView({behavior:'smooth'});};return false;" style="color:#fff;text-decoration:none;font-size:13px;">EFINOPEGDUTIDE (1건)</a> &nbsp;|&nbsp; <a href="#" onclick="var el=document.getElementById('kw-3');if(el){el.scrollIntoView({behavior:'smooth'});};return false;" style="color:#fff;text-decoration:none;font-size:13px;">GLP-1 (1건)</a> &nbsp;|&nbsp; <a href="#" onclick="var el=document.getElementById('kw-4');if(el){el.scrollIntoView({behavior:'smooth'});};return false;" style="color:#fff;text-decoration:none;font-size:13px;">PG-102 (2건)</a> &nbsp;|&nbsp; <a href="#" onclick="var el=document.getElementById('kw-5');if(el){el.scrollIntoView({behavior:'smooth'});};return false;" style="color:#fff;text-decoration:none;font-size:13px;">CAGRISEMA (2건)</a> &nbsp;|&nbsp; <a href="#" onclick="var el=document.getElementById('kw-6');if(el){el.scrollIntoView({behavior:'smooth'});};return false;" style="color:#fff;text-decoration:none;font-size:13px;">동아ST (2건)</a> &nbsp;|&nbsp; <a href="#" onclick="var el=document.getElementById('kw-7');if(el){el.scrollIntoView({behavior:'smooth'});};return false;" style="color:#fff;text-decoration:none;font-size:13px;">RESMETIROM (1건)</a></div>
+  <a href="https://go2god4u-glitch.github.io/KTH_bionews_morning/archive/" style="color:#fff;font-size:13px;">📚 지난 리포트</a>
+</div>
+<div class="status-banner status-fresh">✔ 2026-12-18 기사 10건 &nbsp;|&nbsp; 마지막 업데이트: 2026년 12월 18일 15:04</div>
+<div class="wrap">
+
+        <section id="kw-0">
+            <h1 class="section-title">#DA-1726</h1>
+            
+            <article class="card card-old">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#e8f0fe;color:#1a5cb8;border:1px solid #bad0f8;">BioSpectator</span><a href="https://www.biospectator.com/news/view/30754" target="_blank">동아 메타비아, 'GLP-1/GCG' 1상 "간지방 추가분석" 발표</a><span class="badge event-badge">임상1상</span><span class="badge event-badge">임상2상</span></h2>
+                    <span class="date">2026-12-17 13:57</span>
+                </div>
+                <div class="card-body"><div class="article_view">
+
+<h4><mark><mark>GLP-1</mark></mark>/GCG 이중작용제 ‘<mark><mark>DA-1726</mark></mark>’, 1상 파트3B 추가분석서 “체중감소 독립적 간지방 감소” 확인..내년 1월 간질환학회(MASH-TAG) 구두발표</h4>
+
+<p><div><img alt="동아 메타비아, 'GLP-1/GCG' 1상 &quot;간지방 추가분석&quot; 발표" src="https://img.etoday.co.kr/pto_db/2026/12/20261217135219_2435104_1200_900.jpg"/></div>
+</p><p><mark>동아에스티</mark>(Dong-A ST)는 관계사 <mark>메타비아</mark>(<mark><mark><mark>MetaVia</mark></mark></mark>)가 비만 및 간 관련 대사질환 치료제 후보물질인 <mark><mark>GLP-1</mark></mark>/글루카곤(GCG) 이중작용제 ‘<mark><mark>DA-1726</mark></mark>’의 임상1상 Part 3B 추가분석 결과를 간질환학회(MASH-TAG 2027)에서 구두발표한다고 17일 밝혔다.</p><p>MASH-TAG 2027은 내년 1월7일부터 9일까지 미국 유타주 파크시티에서 개최되는 간질환 관련 학술행사다. 11회째를 맞는 MASH-TAG는 대사이상 지방간염(MASH), 간 섬유화, 비만 및 관련 대사질환 분야의 최신 연구성과와 치료제 개발동향을 공유하는 자리다.</p><p><mark>메타비아</mark>의 <mark><mark>DA-1726</mark></mark> 임상 1상 Part 3B 연구 초록은 우수 초록(Distinguished Abstract)으로 선정됐으며, 이번 학회 구두발표 대상 5개 초록에 포함됐다고 회사는 설명했다.</p><p>이번에 발표하는 데이터는 앞서 공개한 <mark><mark>DA-1726</mark></mark> 임상 1상 Part 3B 중간분석의 추가분석 결과다. MASH-TAG에서 ‘<mark><mark>GLP-1</mark></mark>/GCG 이중 수용체 작용제인 <mark><mark>DA-1726</mark></mark>은 제지방량을 비교적 잘 보존하면서 간 지방과 체중을 유의미하게 감소시킨다: 무작위 위약대조시험(<mark><mark>DA-1726</mark></mark>, a <mark><mark>GLP-1</mark></mark>/Glucagon Dual-Receptor Agonist, Leads to Significant Reduction in Liver Fat and Weight Loss, with Relative Preservation of Lean Mass: A Randomized Placebo-Controlled Trial)’이라는 제목으로 발표된다.</p><p><mark><mark>DA-1726</mark></mark>은 <mark><mark>GLP-1</mark></mark> 및 GCG 수용체 이중작용제로, <mark><mark>GLP-1</mark></mark> 수용체 활성화를 통한 체중감소 및 대사 개선효과와 함께 GCG 수용체 활성화를 통해 간에 직접 작용해 지방산의 베타산화(β-oxidation)를 촉진하는 기전을 갖고 있다.</p><p>임상 1상 Part 3B는 비만 성인을 대상으로 <mark><mark>DA-1726</mark></mark>을 16주간 주 1회 피하투여(SC)해 체중감소효과와 간 지방, 혈당 등 대사관련지표 및 안전성을 평가한 무작위 배정, 위약대조 임상이다. <mark><mark>DA-1726</mark></mark> 투여군 15명과 위약군 4명이 중간분석에 포함됐으며, 투여용량은 최초 4주간 16mg, 다음 4주간 32mg을 거쳐 목표용량인 64mg까지 단계적으로 증량했다.</p><p>추가분석 결과, 투약 109일(16주) 차 <mark><mark>DA-1726</mark></mark> 투여군의 간 지방 Z-점수(Liver Fat Z-score)는 위약군에 비해 통계적으로 유의미하게 더 낮게 나타났다(-1.29, p&lt;0.001). 간 지방 Z-점수는 체중감소와 독립적인 간 지방 감소효과를 확인하는 데 활용하는 지표로, 회사는 따라서 이번 결과가 <mark><mark>DA-1726</mark></mark>이 체중감소에 따른 간 지방 감소효과뿐만 아니라 체중감소와 독립적으로도 간 지방을 감소시킬 수 있는 가능성을 나타낸다고 부연했다.</p><p>앞서 <mark>메타비아</mark>가 발표한 임상 1상 Part 3B 중간분석 결과에서는 투여 109일차에 <mark><mark>DA-1726</mark></mark> 투여군은 위약대비 간 지방이 68% 감소했으며, 체중은 13.5% 감소했다. <mark><mark>DA-1726</mark></mark> 투여군의 기준선 대비 평균 체중감소율은 11.9%로, 평균 12.19kg 감소한 것으로 나타난 바 있다. 또한 <mark><mark>DA-1726</mark></mark> 투여군은 임상기간동안 양호한 내약성을 보였으며, 간 지방 감소뿐만 아니라 내장지방, 체중, 허리둘레 감소 및 상대적인 제지방량 보존 효과를 나타냈다.</p><p><mark>메타비아</mark>는 이번 추가분석 결과를 바탕으로 간질환 치료제로서 <mark><mark>DA-1726</mark></mark>의 개발을 지속할 계획이다. 내년 하반기 음주가 동반된 대사이상지방간질환(MetALD)과 알콜성간질환(ALD) 환자를 대상으로 간 생검을 실시하지 않는 임상2상을 개시할 계획이다.</p><p>김형헌 <mark>메타비아</mark> 대표는 “이번 임상1상 파트3B 추가분석 결과가 우수 초록으로 선정되고 구두발표 대상으로 채택된 것은 <mark><mark>DA-1726</mark></mark> 임상 데이터의 과학적·임상적 중요성을 보여준다”며 “이번 추가분석 결과는 <mark><mark>DA-1726</mark></mark>이 체중감소효과를 넘어 간 지방을 감소시킬 수 있는 가능성을 보여주는 것으로, 간질환 치료제로서의 차별화 가능성과 향후 임상2상 추진근거를 한층 강화했다”고 말했다.</p> <div>
+
+<p>&lt;저작권자 © 바이오스펙테이터 무단전재 및 재배포, AI학습 이용 금지&gt;</p>
+<p>보도자료 및 기사제보 <a href="mailto:press@bios.co.kr">press@bios.co.kr</a></p>
+</div>
+</div></div>
+                <div class="card-footer">
+                    <a href="https://www.biospectator.com/news/view/30754" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+            <article class="card card-old">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#fff3e0;color:#7a3e00;border:1px solid #ffcc80;">바이오타임즈</span><a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37040" target="_blank">메타비아, 비만 신약 간 지방 감소 확인…‘MASH-TAG’ 구두 발표</a><span class="badge event-badge">임상1상</span><span class="badge event-badge">임상2상</span></h2>
+                    <span class="date">2026-12-17</span>
+                </div>
+                <div class="card-body"><div class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<h2>투약 16주 차 간 지방 지표 유의미 감소<br/>
+하반기 음주 동반 간질환 임상 2상 개시</h2><div>
+<figure data-idxno="48592" data-type="photo"><div>
+<img src="https://cdn.biotimes.co.kr/news/photo/202612/37040_48592_917.jpg"/></div>
+<figcaption></figcaption>
+</figure>
+</div>
+<p>[바이오타임즈] <mark>동아에스티</mark> 관계사가 개발 중인 비만 치료 후보물질이 체중 감소와 별개로 간 지방을 줄이는 효과를 국제 학회에서 공개한다.</p>
+<p><mark>동아에스티</mark>는 <mark>메타비아</mark>(<mark><mark><mark>MetaVia</mark></mark></mark>)가 2027년 1월 7일 미국 유타주에서 열리는 ‘MASH-TAG 2027’에서 ‘<mark><mark>DA-1726</mark></mark>’의 임상 1상 추가 분석 결과를 구두 발표한다고 17일 밝혔다.</p>
+<p>MASH-TAG는 대사이상 지방간염(MASH)과 비만 분야의 연구 성과를 공유하는 학술행사다. <mark>메타비아</mark>의 연구 초록은 우수 초록으로 선정돼 구두 발표 대상 5개에 포함됐다.</p>
+<p>이번 발표 내용은 비만 성인을 대상으로 <mark><mark>DA-1726</mark></mark>을 16주간 주 1회 피하 투여한 무작위 배정, 위약 대조 연구의 추가 분석 결과다. 투여 용량은 16mg에서 시작해 목표 용량인 64mg까지 단계적으로 늘렸다.</p>
+<p>분석 결과 투약 109일 차 <mark><mark>DA-1726</mark></mark> 투여군의 간 지방 Z-점수는 위약군 대비 통계적으로 유의하게 감소했다. 양 집단 간 추정 치료 효과 차이는 -1.29로 집계됐다.</p>
+<p>간 지방 Z-점수는 영국 바이오뱅크 데이터를 기반으로 유사한 체격의 기준 집단과 비교해 개인의 간 지방 함량을 표준화한 지표다.</p>
+<p><mark>메타비아</mark> 측은 체중 및 체격 변화 영향을 보정한 이후에도 이 같은 수치 차이가 발생한 것은 체중 감소와 독립적으로 간 지방을 줄일 수 있는 가능성을 시사한다고 설명했다.</p>
+<p><mark><mark>DA-1726</mark></mark>은 <mark><mark>GLP-1</mark></mark> 및 글루카곤 수용체 이중작용제다. <mark><mark>GLP-1</mark></mark> 수용체 활성화로 체중을 줄이고 글루카곤 수용체 활성화를 통해 간에 직접 작용해 지방산 산화를 촉진한다.</p>
+<p>앞서 공개된 중간 분석에서 투약 16주 차 <mark><mark>DA-1726</mark></mark> 투여군은 위약 대비 간 지방이 68%, 체중이 13.5% 감소했다. 기저치 대비 평균 체중 감소량은 12.19kg이었다.</p>
+<p>자기공명영상 양성자밀도 지방분율(MRI-PDFF) 분석에서는 투여군 12명 중 10명이 간 지방 함량을 30% 이상 줄였다. 임상 시작 당시 지방간이 있던 5명은 모두 정상 수치를 회복했다.</p>
+<p><mark>메타비아</mark>는 심장 대사 질환 치료제 개발에 집중하기 위해 옛 뉴로보 파마슈티컬스(NeuroBo Pharmaceuticals)에서 최근 사명을 변경한 미국 나스닥 상장사다.</p>
+<p>회사는 이번 추가 분석 결과를 바탕으로 2027년 하반기 음주가 동반된 대사이상지방간질환(MetALD) 및 알코올 관련 간질환(ALD) 환자를 대상으로 비생검 임상 2상을 개시할 방침이다.</p>
+<p>김형헌 <mark>메타비아</mark> 대표이사는 “이번 결과는 간질환 치료제로서의 차별화 가능성과 향후 임상 2상 추진의 근거를 한층 강화했다”라고 말했다.</p>
+<p>[바이오타임즈=정민아 기자] <a href="mailto://news@biotimes.co.kr">news@biotimes.co.kr</a></p>
+
+
+
+
+
+
+
+
+ </div></div>
+                <div class="card-footer">
+                    <a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37040" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+        </section>
+        <section id="kw-1">
+            <h1 class="section-title">#에페글레나타이드</h1>
+            
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#e8f0fe;color:#1a5cb8;border:1px solid #bad0f8;">BioSpectator</span><a href="https://www.biospectator.com/news/view/30762" target="_blank">한미약품, '에페' 비만 국내 3상 "체중감량 72% 체지방"</a><span class="badge new-badge">NEW</span><span class="badge event-badge">임상3상</span></h2>
+                    <span class="date">2026-12-18 08:53</span>
+                </div>
+                <div class="card-body"><div class="article_view">
+
+<h4>[ObesityWeek 2026] '에페' 국내 3상 64주차 체중감량 10.6% "유지", 에페 전환 위약군은 24주만에 7.6% 감소..허리둘레·간 대사 지표도 감소</h4>
+
+<p><div><img alt="한미약품, '에페' 비만 국내 3상 &quot;체중감량 72% 체지방&quot;" src="https://img.etoday.co.kr/pto_db/2026/12/20261217145221_2435185_488_316.png"/><p>▲지난달 16일 ‘Obesity Week 2026’에서 박철영 강북삼성병원 교수, 임수 분당서울대병원 교수, 홍상모 한양대구리병원 교수가 에페 3상 임상시험 64주 결과 포스터 발표를 진행하고 있다</p></div>
+</p><p>한미약품(Hanmi Pharmaceutical)이 비만 치료제 <mark><mark>GLP-1</mark></mark> 약물 ‘에페(성분명 <mark>에페글레나타이드</mark>)’로 국내 비만 임상3상에서 64주 장기추적 효능 결과를 발표했다.</p><p>한미약품은 지난달 14일부터 17일(현지시간)까지 미국 워싱턴 D.C.에서 열린 미국 비만학회(ObesityWeek 2026)에서 에페 국내 임상3상 64주차 결과를 포스터로 발표했다고 18일 밝혔다.</p><p>이번 발표는 임상3상에 참여한 박철영 강북삼성병원 내분비내과 교수, 임수 분당서울대병원 내분비대사내과 교수, 홍상모 한양대구리병원 내분비대사내과 교수가 참석해 진행했다.</p><p>이번 연구는 당뇨병이 없는 국내 비만 또는 과체중 성인 448명을 대상으로 진행됐다. 대상자는 체질량지수(BMI)가 30kg/㎡ 이상이거나, 체중 관련 동반질환을 한가지 이상 가지면서 BMI가 27kg/㎡ 이상 30kg/㎡ 미만인 한국인 성인이다. 참가자들은 초기 40주 동안 에페 또는 위약을 투여받았고, 이어진 24주의 연장 기간에는 기존 투여군은 에페 투여를 지속하고 위약군은 에페로 전환했다.</p><p>그 결과 에페를 지속 투여한 환자군은 64주 시점까지 임상적으로 의미있는 체중감량 효과를 유지했다. 평균 체중감량률은 40주 9.8%에서 64주 10.6%로 나타났으며, 64주 시점에 환자의 77.7%가 5% 이상, 54.5%가 10% 이상의 체중감량을 달성했다. 40주까지 위약을 투여한 뒤 에페로 전환한 환자군에서도 24주만에 기저치 대비 7.6%의 체중감량이 확인됐다.</p><p>한미약품은 이번 발표에서 감량된 체중의 체성분 구성, 간 대사 변화까지 함께 평가했다. 그 결과 감소한 체중의 약 72%가 체지방량 감소에서 비롯된 것을 확인했다. 또한 허리둘레가 줄고 간대사 관련 지표(CAP; 간내 지방축적 정도 평가)가 감소되는 양상도 관찰됐다. 비만 치료의 목표가 단순한 체중감소를 넘어 복부비만과 대사 위험을 함께 관리하는 데 있다는 점에서, 이번 연구 결과 발표는 에페의 장기적인 체중관리 가치를 뒷받침하는 근거가 될 것으로 회사측은 기대한다.</p><p>안전성 측면에서 양호한 내약성을 관찰됐다. 부작용은 대부분 경증 또는 중등도였고, 위장관계(GI) 부작용으로 시험약 투여를 중단한 비율은 에페 투여 40주 동안 1.3%, 장기 관찰기간에는 1.7%였다.</p><p>연구진은 “비만은 단기간에 체중을 줄이는 것만으로 치료가 끝나는 질환이 아니라, 감량한 체중을 건강하게 유지하면서 복부비만과 대사 위험요인을 지속적으로 관리해야 하는 만성질환”이라며 “이번 연구를 통해 한국인 비만 환자에서 에페의 체중감량 효과가 64주까지 유지되고, 체지방량과 허리둘레 및 간 대사 관련 지표도 함께 개선되는 양상을 확인했다”고 말했다.</p><p>현장에 참석한 김나영 한미약품 부사장은 “이번 Obesity Week 발표는 국내 환자를 대상으로 확보한 에페의 장기 임상 근거를 세계 비만 전문가들과 공유했다는 데 의미가 있다”며 “한미약품은 앞으로도 한국인 비만 환자의 특성과 실제 치료환경을 반영한 근거를 꾸준히 축적하고, 환자가 건강한 체중감량을 달성해 이를 장기간 유지할 수 있도록 치료 전반을 지원하겠다”고 말했다.</p> <div>
+
+<p>&lt;저작권자 © 바이오스펙테이터 무단전재 및 재배포, AI학습 이용 금지&gt;</p>
+<p>보도자료 및 기사제보 <a href="mailto:press@bios.co.kr">press@bios.co.kr</a></p>
+</div>
+</div></div>
+                <div class="card-footer">
+                    <a href="https://www.biospectator.com/news/view/30762" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#f3e5f5;color:#5c007a;border:1px solid #ce93d8;">파마타임즈</span><a href="https://www.pharmatimes.co.kr/news/articleView.html?idxno=10347" target="_blank">[팜스톡] 제약주 시총 4,891억 반등…한미약품 등 세 대형주 ‘의존’</a><span class="badge new-badge">NEW</span><span class="badge event-badge">임상3상</span></h2>
+                    <span class="date">2026-12-18</span>
+                </div>
+                <div class="card-body"><article class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<h2>총 179종목 중 상승 85곳·하락 72곳…합산 시총 193조5,016억 원  <br/>
+코스피 제약 7,479억 원 늘어나…코스닥 제약 2,588억 원 ‘감소세’<br/>
+삼천당제약 727억 원 보탰지만…엘앤씨바이오·휴젤 나란히 ‘약세’<br/>
+애드바이오텍·이엔셀 두 자릿수 ‘급등’…증가분 합계 108억 원 그쳐</h2> <div>
+<figure data-idxno="11747" data-type="photo"><img alt="▲ 이미지 제작=인공지능(AI) / 데이터 제공=파마타임스" src="https://cdn.pharmatimes.co.kr/news/photo/202612/10347_11747_1046.png"/>
+<figcaption>▲ 이미지 제작=인공지능(AI) / 데이터 제공=파마타임스</figcaption>
+</figure>
+</div>
+<p>제약바이오주 시가총액이 하루 만에 반등했지만 두 시장의 흐름은 갈렸다. 유가증권시장에서는 오른 기업이 내린 기업보다 많았고, 대형주 세 곳의 시총 증가액은 두 시장 전체 순증가액을 웃돌았다. 반면 코스닥에서는 일부 종목의 두 자릿수 상승에도 주요 하락주에서 줄어든 금액이 더 커, 시장지수 반등이 제약주로 이어지지 않은 것이다.</p>
+<p>18일 &lt;파마타임스&gt;가 코스피(유가증권시장) 제약 49종목과 코스닥 제약 130종목 등 179종목의 한국거래소 정규장 종가와 시가총액(시총)을 전수 분석한 결과, 합산 시총은 지난 16일 193조125억 원에서 17일 193조5,016억 원으로 4,891억 원(0.25%) 증가했다.</p>
+<p>종목별로는 상승 85곳, 하락 72곳, 보합 11곳이었다. 두 거래일의 종가를 비교하기 어려운 11곳을 제외하면 상승 비중은 50.6%로, 절반을 조금 넘는 수준이다. 다만 오른 종목이 더 많았던 코스피 제약과 하락이 우세했던 코스닥 제약의 분위기는 달랐다.</p>
+<div>
+<figure data-idxno="11748" data-type="photo"><img alt="▲ 분석 및 인포그래픽=파마타임스" src="https://cdn.pharmatimes.co.kr/news/photo/202612/10347_11748_1140.png"/>
+<figcaption>▲ 분석 및 인포그래픽=파마타임스</figcaption>
+</figure>
+</div>
+<p><strong>◆ 양대 지수 동반 반등…코스닥 제약 0.57% 하락 ‘역행’</strong></p>
+<p>17일 코스피는 전 거래일보다 113.97포인트(2.26%) 오른 5,153.66에 마감했다. 코스닥도 10.94포인트(1.49%) 상승한 743.46으로 장을 마쳐 전날의 하락분을 만회했다.</p>
+<p>투자자별로는 기관이 두 시장에서 모두 순매수했다. 외국인은 유가증권시장에서 순매도하고 코스닥에서는 순매수했으며, 개인은 두 시장 모두 매도 우위였다. 원·달러 환율은 오후 3시 30분 기준 전 거래일보다 5.2원 내린 1,344.8원을 기록했다.</p>
+<div>
+<figure data-idxno="11749" data-type="photo"><img alt="▲ 분석 및 인포그래픽=파마타임스" src="https://cdn.pharmatimes.co.kr/news/photo/202612/10347_11749_1215.png"/>
+<figcaption>▲ 분석 및 인포그래픽=파마타임스</figcaption>
+</figure>
+</div>
+<p>제약주는 두 시장 모두 시장지수보다 부진했다.</p>
+<p>코스피 제약지수는 0.51% 오른 16,071.76으로, 코스피보다 상승률이 1.75%포인트 낮았다. 코스닥 제약지수는 0.57% 내린 7,357.40을 기록해 코스닥과 반대로 움직였다. 시장지수와의 등락률 격차도 2.06%포인트로 더 컸다.</p>
+<p>시장별 시총도 제약지수와 같은 방향으로 움직였다.</p>
+<p>코스피 제약 49종목의 합산 시총은 지난 16일 147조3,506억 원에서 이날 148조985억 원으로 7,479억 원(0.51%) 늘었다. 종목별로는 상승 31곳, 하락 12곳, 보합 5곳이었으며 1곳은 종가 비교가 어려웠다. 시장지수 상승률에는 못 미쳤지만 오른 종목은 내린 종목의 두 배를 넘었다.</p>
+<p>반면 코스닥 제약 130종목은 같은 기간 45조6,619억 원에서 45조4,031억 원으로 2,588억 원(0.57%) 줄었다. 54곳이 오르고 60곳이 내렸으며, 6곳은 보합이었다. 나머지 10곳은 종가를 비교할 수 없었다. 상승과 하락 종목 수는 여섯 곳 차이였지만, 하락 종목에서 줄어든 시총이 더 컸다.</p>
+<p><strong>◆ 삼성바이오·셀트리온·한미약품 6,340억 ‘증가’…전체 순증가액 ‘상회’</strong></p>
+<p>두 시장의 합산 시총을 끌어올린 것은 코스피 대형주였다.</p>
+<p>삼성바이오로직스의 주가는 지난 16일 140만 원에서 이날 140만5,000원으로 0.36% 올랐다. 같은 기간 시총은 67조9,853억 원에서 68조2,281억 원으로 2,428억 원 늘었다. 주가 상승률은 코스피 제약지수에도 못 미쳤지만 시총 증가액은 두 시장 제약주 가운데 가장 컸다.</p>
+<p>셀트리온도 지난 16일 21만2,500원이던 주가가 이날 21만3,500원으로 0.47% 상승했다. 시총 증가액은 2,321억 원이었다. 두 회사 모두 1%를 밑도는 상승률로 각각 2,000억 원 넘는 시총을 보탠 것이다.</p>
+<p>여기에 한미약품의 증가액 1,591억 원을 더하면 세 회사에서 늘어난 시총은 총 6,340억 원이다. 코스피 제약 순증가액의 84.8%다. 나머지 46곳에서도 1,138억 원을 보탰지만 코스닥 제약에서 줄어든 2,588억 원까지 메우지는 못했다.</p>
+<div>
+<figure data-idxno="11750" data-type="photo"><img alt="▲ 분석 및 인포그래픽=파마타임스" src="https://cdn.pharmatimes.co.kr/news/photo/202612/10347_11750_1316.png"/>
+<figcaption>▲ 분석 및 인포그래픽=파마타임스</figcaption>
+</figure>
+</div>
+<p>두 시장 전체 순증가액과 비교하면 세 회사의 비중은 129.6%로 높아진다. 세 곳의 증가액이 전체 순증가액보다 큰 것은 나머지 176곳의 시총이 합계 1,449억 원 줄었기 때문이다. 코스피 제약 안에서는 세 대형주를 빼도 증가했지만, 코스닥까지 더하면 감소로 돌아서는 것이다.</p>
+<p><strong>◆ 한미약품 2.78% ‘상승’…최인영 대표 선임·비만약 임상 공개</strong></p>
+<p>세 대형주 가운데 주가 상승률이 가장 높았던 곳은 한미약품이었다. 이 회사의 주가는 지난 16일 45만 원에서 이날 46만2,500원으로 2.78% 올랐다. 이 기간 시총은 5조 7,266억 원에서 5조 8,856억 원으로 1,591억 원 늘었다.</p>
+<p>주가가 강세를 보인 이날 한미약품은 연구개발(R&amp;D)을 이끌어온 최인영 부사장을 신임 대표이사로 선임했다. 최 신임 대표는 올해 성사된 기술수출 세 건의 대상 후보물질 개발을 주도하는 등 주요 신약의 개발과 기획을 맡아온 인물이다.</p>
+<div>
+<figure data-idxno="11751" data-type="photo"><img alt="▲ 분석 및 인포그래픽=파마타임스" src="https://cdn.pharmatimes.co.kr/news/photo/202612/10347_11751_1459.png"/>
+<figcaption>▲ 분석 및 인포그래픽=파마타임스</figcaption>
+</figure>
+</div>
+<p>경영진 교체 소식과 함께 비만치료제 ‘에페(성분명 <mark>에페글레나타이드</mark>)’의 장기 임상 자료도 공개됐다. 지난달 미국 워싱턴 D.C.에서 열린 비만학술대회 ‘ObesityWeek 2026’에서 포스터로 발표한 국내 임상 3상 64주 결과다.</p>
+<p>해당 연구에서 에페 투여를 지속한 환자군의 평균 체중감량률은 40주 9.8%에서 64주 10.6%로 높아졌다. 줄어든 체중의 약 72%는 체지방 감소에 따른 것으로 나타났다.</p>
+<p><strong>◆ 파마리서치 ‘시총 감소 1위’…퓨쳐켐 주가 15.21% ‘하락’</strong></p>
+<p>코스닥 제약에서는 주요 종목의 하락이 상승 종목의 증가분을 상쇄했다.</p>
+<p>시총 감소액이 가장 컸던 곳은 파마리서치였다. 이 회사의 주가는 지난 16일 24만3,500원에서 이날 23만1,500원으로 4.93% 내려 시총이 1,247억 원 줄었다. 엘앤씨바이오도 5.22% 하락해 654억 원, 휴젤은 2.41% 내려 611억 원이 각각 감소했다. 세 회사에서 줄어든 시총은 2,511억 원으로 코스닥 제약 순감소액의 97.1%에 달했다. 이들을 제외한 나머지 127곳의 합산 시총도 76억 원 쪼그라들었다.</p>
+<div>
+<figure data-idxno="11752" data-type="photo"><img alt="▲ 분석 및 인포그래픽=파마타임스" src="https://cdn.pharmatimes.co.kr/news/photo/202612/10347_11752_1557.png"/>
+<figcaption>▲ 분석 및 인포그래픽=파마타임스</figcaption>
+</figure>
+</div>
+<p>다른 주요 종목에서는 상승과 하락이 엇갈렸다. 삼천당제약은 1.60% 올라 시총이 727억 원 늘었고, 펩트론과 케어젠도 각각 233억 원과 188억 원을 보탰다. 반면 에이비엘바이오와 HLB에서는 각각 560억 원과 533억 원이 줄어 상승 종목의 증가분을 깎았다.</p>
+<p>주가 하락률로는 퓨쳐켐이 두드러졌다. 이 회사의 주가는 지난 16일 7,100원에서 이날 6,020원으로 15.21% 내렸고 시총은 335억 원 감소했다.</p>
+<p>반면 애드바이오텍은 같은 기간 876원에서 1,002원으로 14.38% 올랐지만 시총 증가액은 39억 원에 그쳤다. 이엔셀도 10.05% 상승해 69억 원을 보탰다. 두 자릿수 상승 종목 두 곳의 증가액을 합해도 퓨쳐켐 한 곳의 감소액에 못 미쳤다.</p>
+<p>결국 코스피 제약에서는 대형주 밖에서도 상승 종목이 많았지만, 두 시장 합산 시총의 반등에는 세 대형주의 기여가 결정적이었다. 코스닥에서는 일부 급등 종목보다 주요 하락주에서 줄어든 금액이 더 커 시장 반등을 따라가지 못했다.</p>
+ </article></div>
+                <div class="card-footer">
+                    <a href="https://www.pharmatimes.co.kr/news/articleView.html?idxno=10347" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+        </section>
+        <section id="kw-2">
+            <h1 class="section-title">#EFINOPEGDUTIDE</h1>
+            
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#e8f0fe;color:#1a5cb8;border:1px solid #bad0f8;">BioSpectator</span><a href="https://www.biospectator.com/news/view/30635" target="_blank">BioSpectator 어워즈 2026, 올해의 Scientist '최인영'</a><span class="badge new-badge">NEW</span><span class="badge event-badge">임상1상</span><span class="badge event-badge">임상3상</span><span class="badge event-badge">기술이전</span></h2>
+                    <span class="date">2026-12-18 06:47</span>
+                </div>
+                <div class="card-body"><div class="article_view">
+
+<h4>[Scientist of the Year.."할 수 있는 것을, 제대로" BioSpectator Awards 2026] 고(故) 임성기 회장의 정신과 DNA 계승한 'R&amp;D 리더십'..2023년부터 R&amp;D 센터장으로 임명, 조직개편 및 변화 주도</h4>
+
+<p><div><img alt="BioSpectator 어워즈 2026, 올해의 Scientist '최인영'" src="https://img.etoday.co.kr/pto_db/2026/12/20261216171827_2434708_456_425.png"/><p>▲최인영 한미약품 대표</p></div>
+</p><p>바이오스펙테이터((BioSpectator)는 2026년 올해의 사이언티스트(Scientist of the Year) 부문 수상자로 한미약품(Hanmi Pharmaceutical) R&amp;D를 이끌어온 최인영 대표를 선정했다. 최 대표는 선정 발표 전날인 17일 열린 한미약품 이사회에서 대표이사로 선임됐다.</p><p>바이오스펙테이터는 현시점에서 국내 제약·바이오 산업에 가장 크게 비어있는 영역이 ‘차세대 R&amp;D 리더십’의 부재(不在)라고 보고 있다. 창간 10주년을 보내며 "할 수 있는 것을, 제대로"라는 캐치프레이즈를 걸고 시작하는 '바이오스펙테이터 어워즈 2026' 시상에서, 올해의 사이언티스트 선정은 신약개발 산업에서 성과를 통해 동료 과학자에게 영감(inspiration)을 불어넣고, 국내 산업이 앞으로 가야할 방향에 대한 통찰력(insight)을 제공하는 'R&amp;D 리더십'을 보여주는 과학자에게 수여한다.</p><p>오늘의 한미약품을 이야기할 때 가장 크게 간과하고 있는 부분은, 고(故) 임성기 회장의 정신과 DNA가 온전히 녹아 계승되고 있다는 점이다. 한미그룹 창업주 임성기 회장은 ‘신약개발 R&amp;D는 내 목숨과도 같다’라는 신념으로 국내 산업에서도 글로벌 신약 연구개발이 가능하다는 것을 보여준, 한국 제약사에서 단연 상징적인 인물이다. 2020년 임성기 회장이 타계한 이후 한미약품은 몇 년째 경영권 분쟁에 휘말리면서, 외부에서는 그동안의 명성이 끝나는 게 아니냐는 우려와 아쉬움이 섞인 시선으로 바라봐왔던 것도 사실이다.</p><p>그러나 그 속에서 한미약품 연구진은 세간의 우려와는 달리, 의외로(?) ‘하던 일을 계속 잘하고 있다’는 평가를 받으며 전혀 흔들리지 않은 스탠스를 보여줬다. 그도 그럴것이 경영권 분쟁 가운데 양측 모두 임성기 정신을 이어가겠다고 내세우며, 특히 한미의 심장과도 같은 '연구소 R&amp;D'에 대한 투자에 대해서는 흔들리지 않는 지원이 계속됐다. 그리고 올해 보란 듯이, 국내 제약·바이오 업계의 침체 속에서 로슈(Roche) 제넨텍(Genentech)과 차세대 비만 에셋에 대해 계약금 1억9000만달러를 포함해 최대 23억달러 규모의 라이선스아웃(L/O) 딜을 체결했다. 여기에 그치지 않고 일라이릴리(Eli Lilly), 바이오마린 파마슈티컬(BioMarin Pharmaceutical)과 글로벌 딜을 체결했고, 또한 첫 국산 <mark><mark>GLP-1</mark></mark> 비만 약 ‘에페’를 상업화하는 등 수많은 성과를 냈다.</p><p>과거의 한미도, 지금의 한미도 그 중심은 임성기 정신이며, 현재 이를 대표하는 인물로 최인영 대표를 꼽는데 회사 안팎에서 이견이 없어보인다. 한미약품은 이번 성과가 드러나기 이전 3~4년전부터, 29년간 임성기 DNA를 그대로 이어받은 ‘한미맨’ 최 대표를 중심으로 그 다음을 준비하기 위해 R&amp;D 체제를 완전히 재정비해왔다. 이 과정에서 한미약품다운 선택을 보여줬는데 화려한 경력을 가진 외부 인력을 영입하는 것이 아닌, 임성기 회장이 지켜오던 자체 R&amp;D 조직에서 답을 찾았다.</p><p><b>R&amp;D 조직 ‘변화 주도’</b></p><p>바이오스펙테이터가 지난 3년간 최인영 대표를 취재하면서 본 모습을 한마디로 표현해본다면, 사이언스에 대한 자신감, 격식에 얽매이지 않는 여유로운 태도라는 두가지 표현이 떠오른다.</p><p>최 대표는 1971년생으로, 지난 1998년 한미약품에 연구원으로 입사했다. 그는 연세대 생물학과를 졸업하고, 성균관대 대학원에서 생명약학 박사 학위를 받았다. 그는 박사학위 주제로 반감기 연장 플랫폼 ‘랩스커버리(LAPSCOVERY™)’ 기술을 적용한 ‘<mark>에페글레나타이드</mark>(제품명 에페)’를 연구하게 된 계기로 한미약품에 입사하게 됐다. 연구원 시절 늘 불만이 많은 편이었으며, 고분고분한 성격이 아니었고, 그 자신도 한미약품에 이렇게 오래 다니게 될지 몰랐다고 말하곤 한다. 그런 까칠한 그를 품은 것은 한미약품의 연구 풍토였고, 지금까지 한미약품에 있게 만든 것은 임성기 회장의 영향이었다.</p><p>최 대표가 본격적으로 존재감을 드러낸 계기는, 지난 2023년 9월에 R&amp;D 센터장으로 임명되면서다. 그전까지 그는 랩스커버리를 적용한 바이오신약 개발을 총괄해왔고, 비만대사, 항암, 희귀질환 등 분야에서 신약 후보물질의 연구개발부터 상업화까지의 전과정을 경험했다. 항암제 분야에서는 호중구감소증 치료 G-CSF 지속형제제 ‘롤론티스®(미국명: 롤베돈®)’, 대사질환에서 첫 국산 <mark><mark>GLP-1</mark></mark> ‘에페’ 등의 개발에 참여했다. 현재까지 350여건의 특허를 등록·보유하고 있다.</p><p>최 대표는 R&amp;D 센터를 책임지면서 한미약품의 R&amp;D 정체성에 더 집중할 수 있도록, 조직을 변화시켰다. 그는 센터장이 되자마자 2개월만에, 임성기 회장의 장녀인 임주현 부회장과 연구조직을 개편했다. R&amp;D센터를 바이오/합성 중심에서 의학적 미충족 수요(unmet needs)가 큰 질환 중심으로 조직을 개편했고, 이를 계기로 비만대사 프로젝트 ‘H.O.P’를 전담할 비만대사팀을 신설했다. 비만을 만성질환의 근본 원인으로 정의해 R&amp;D를 추진한다는 목표를 내세웠다. 한미약품은 20년 이상 대사질환에서 인크레틴(incretin)에 대한 전문성을 쌓아왔고, 2020년대 초부터 전세계 의약품 시장에서 비만 치료제 영역이 본격적으로 열리기 시작하면서 이제는 기회를 놓치지 않겠다는 결단으로도 읽혔다.</p><p>항암 영역에서 새로운 변화의 바람도 불어넣고 있는데, 한미약품이 기존에 강점을 가진 저분자화합물에 대한 역량을 토대로 여러 기술의 융합 가능성을 탐색하면서 모달리티(modality) 확장을 추진하고 있다. 그러면서 최근 mRNA 항암제, 표적단백질분해(TPD), ‘저분자-약물접합체(small-molecule drug conjugate, SMDC)’와 같은 새로운 접근법 등이 글로벌 학회에서 하나둘 모습을 드러내고 있다.</p><p>단순 조직만을 개편한 것은 아니었다. 최 대표는 센터장이 되고 나서 한미약품 연구소 1층 풍경은 딱딱한 회의실에서 더 소통할 수 있는 알록달록한 공간으로 바뀌었다. 소위 아무도 쓰지 않는 공간과 낡은 생각은 버리고, 그가 경험해왔던 ‘계급장을 떼고 자유롭게 얘기할 수 있는’ 분위기를 만들기 위해서였고, 바람대로 한창 바쁜 업무시간에 찾은 한미약품 연구소 전경은 시끌벅적했다.</p><p>최 대표는 2024년 전무, 2026년 부사장으로 승진하면서 한미약품내 R&amp;D 리더십을 강화해 왔다. 이 과정에서 초기 R&amp;D 파이프라인이 지속적으로 나오면서, 동시에 대규모 임상개발 투자를 결정할 수 있는 체제를 구축하도록 연구조직을 바꿔왔다. 지난 17일 대표이사로 새로 선임된 최 대표는 현재 임성기재단 이사도 맡고 있다.</p><p><b>실패와 진전</b></p><p>한미약품이 국내 신약개발사에 역사적 기록을 남긴 해는 2015년으로, 릴리, J&amp;J(Johnson &amp; Johnson), 사노피, 베링거인겔하임 등 빅파마에 총 6건의 글로벌 라이선스아웃 딜을 성사시킨다. 지금까지도 유례가 없는 사례로 전체규모가 7조원이 넘었고, 이는 그 자체로 국내 제약사와 바이오텍에 ‘신약개발을 해야한다!’는 신호탄이 됐다. 한미약품 내부적으로 2015년 이후 가장 큰 기조 변화로 연구뿐만 아니라 임상개발도 글로벌로 가자는 것으로 바뀌었고, 현재도 한미약품은 미국과 유럽을 중심으로 파이프라인의 임상개발을 진행하고 있다.</p><p>사실 잇단 기술이전을 이루기 직전의 내부 사정은 다소 달랐는데, 당시 기술이전이 이뤄졌던 키워드는 랩스커버리 기술로, 주로 대사질환에 적용돼 연구개발이 진행되고 있었다. 한미약품은 공격적으로 R&amp;D를 진행하면서 파이프라인을 쌓아갔는데, 수천명 대상의 임상개발을 자체적으로 진행할 수 없다는 것을 인정하고 2013~2014년 파트너사를 찾자는 기조로 바뀌면서, 연달아 딜이 성사됐던 것이었다. 그러나 이후 기술을 반환받으면서, ‘성공’한 신약 파이프라인이 하루 아침에 ‘실패’한 것으로 둔갑했다. 그 과정을 버틴 힘은 사이언스였다.</p><p>최 대표를 지금까지 오게 한 동력에는, <mark>에페글레나타이드</mark>가 있다. 그에게 가장 큰 기쁨을 주면서 동시에 가장 큰 좌절을 맛보게 했던 약물이다. 주1회 투여하는 <mark><mark>GLP-1</mark></mark> 수용체 작용제(agonist)로, 박사학위 주제이자 그가 한미약품에 들어온 시작점이기도 했던 약물이다. 사노피에 2015년 기술수출된 이후 5건의 임상3상을 진행하면서 2021년 초 미국 식품의약국(FDA) 시판허가까지 예정됐지만, 사노피가 당뇨병 분야에서 철수하면서 <mark>에페글레나타이드</mark>를 반환받았고 글로벌 상업화 타이밍을 놓치게 됐다. 앞서 제조이슈와 미국 약가정책 변화 등 복잡한 상황도 함께 작용했다.</p><p>한미약품은 2010년 <mark>에페글레나타이드</mark>(HM11260C)의 임상1상을 시작했다. 당시만해도 <mark>노보노디스크</mark>(現 노보)도 이미 <mark><mark>GLP-1</mark></mark> 제품이 있는 상태에서 주1회 투여하는 ‘<mark>세마글루타이드</mark>’로 임상에 들어가는게 맞는가를 고민하다가, 막 임상에 진입하던 시기였다. 비만과 대사질환에서 글루카곤(glucagon, GCG) 연구는 한미약품이 가장 앞서갔다. 한미약품은 10년전부터 글루카곤이 비만과 섬유화를 개선하는 효능에 주목해왔고, <mark><mark>GLP-1</mark></mark>에 글루가콘을 활성화하는 기전을 가장 먼저 시도했으며 현재는 릴리, <mark>노보노디스크</mark> 등이 뒤따라가고 있다. 한미약품이 인크레틴 경쟁에서 적어도 과학에서는 <mark>노보노디스크</mark>, 릴리와 ‘대등하게 경쟁해왔다’고 자신하는 이유다.</p><p>한미약품은 사노피로부터 <mark>에페글레나타이드</mark>를 반환받은 이후, 비만 적응증에서 국내 임상3상 개발에 들어가 3년만에 시판허가에 성공했다. 내부적으로 반환받고 다시 임상개발을 재개하는데, 경영진을 설득할 필요는 없었고, 오히려 왜 빨리 시작하지 않았느냐고 반문했다고 한다. 반환을 받은 후 <mark>에페글레나타이드</mark>의 임상개발을 시작하기까지는, H.O.P 포트폴리오에 편입해 체계적인 전략을 구상하는데 시간을 썼다.</p><p>한미약품이 한창 기술반환을 받았을 때도, 임성기 회장은 ‘신약개발을 하는 과정에서 만나게 되는 일이다’라고 했고, 실패에 대해서도 ‘배운 게 있으면 됐다. 그럼 됐네’라는 태도를 유지했다. 늘 당연하게 듣던 얘기지만, 현재의 한미약품 R&amp;D 저변에 흐르는 정신이고, 국내 다른 신약개발사에서는 좀처럼 찾아보기 어려운 장면이다.</p><p>실패에서 다시 기회를 찾은 사례는, 한미약품에 자유로운 상상력을 불어넣은 것 같다. 한미약품은 J&amp;J로부터 반환받은 <mark><mark>GLP-1</mark></mark>/GCG 수용체 이중작용제 ‘<mark>에피노페그듀타이드</mark>(<mark><mark><mark>efinopegdutide</mark></mark></mark>, <mark><mark>MK-6024</mark></mark>)’를 미국 머크(MSD)에 2020년 대사이상관련 지방간염(MASH) 적응증으로 다시 기술수출했고, 머크는 올해 임상2b상에서 1차와 2차 종결점을 달성한 결과를 발표했다. 그 결과는 글로벌 최고권위지인 란셋(The Lancet)에 동시 게재됐다. 한미약품은 후속 인크레틴 에셋에 대해서도 염증질환, 뇌질환, 암질환 등 다양한 방향에서 적응증 확대 가능성을 모색하는 연구결과를 업데이트하고 있다.</p><p>한미약품은 인크레틴 영역에서 리더십을 되찾고 있고, 그 시작점이 올해 로슈와 근육을 보전하거나 늘리는 UNC2 유사체 ‘HM17321’에 대한 딜을 체결한 것이다. 한미약품은 <mark>에페글레나타이드</mark>의 반환을 계기로, 비만에서 진짜 미충족 수요가 무엇인지에 대해 질환의 정의부터 치열하게 고민하기 시작했기에 가능한 일이었다. 따라서 현재 회사의 밸류(value)를 만들고 있는 근육관련 연구개발에 대해 5~6년전부터 베팅할 수 있었다.</p><p>이러한 방향은 자연스럽게, 항노화와 역노화(reverse-aging) 신약개발로 이어지고 있다. 과거 많은 실패를 겪은 근감소증(sarcopenia) 신약개발이라는 키워드로, 한미약품은 비만에서 파생되는 근육 관련 프로그램이 인크레틴과 더불어 노화로 파이프라인을 확장하는 브릿지(bridge)가 될 것으로 내다보고 있다.</p><p>이 과정 속에서 글로벌 파트너사를 선정하는 기준도 만들어졌다. 단순히 돈의 가치가 아닌, 얼마나 진심으로 사이언스를 잘 이해하는지, 에셋의 차별성을 이해하고 제대로 개발할 것인지를 보고 라이선스아웃 딜을 진행하고 있다.</p><p><b>무엇을 지키고 있는가</b></p><p>한미약품 연구소에는 임성기 정신은 공간, 행동, 문화 모든 곳에 고스란히 녹아있다.</p><p>최 대표가 중요하게 생각하는 것은 연구의 독립성이다. 초기 R&amp;D 과제를 진행할 때 연구자가 시도해보고 싶은 것을 할 수 있도록 자유롭게 열어두고, 경영진이나 전략그룹의 그 누가도 초기 과제는 간섭하지 못하도록 방어막을 견고하게 쳐두고 있다. 그 과정을 통해서 연구원이 배우고, 과제를 보는 안목도 발전시킬 수 있다. 초기 과제에서는 시행착오가 상당히 중요하고, 이러한 자유(freedom)를 유지하기 위해서 많은 노력을 쏟아붓고 있다.</p><p>한미약품의 DNA에는 ‘실패에서 배웠는가’라는 선대 회장의 물음이 근간을 이루고 있다. 최 대표는 지난 10월 세미나 자리에서 잇따른 딜 성과를 내는 비결을 묻는 질문에 “신약개발에 대한 성과를 묻기 이전에, 회사에 실패를 용인해 주는 문화가 있는가를 묻고 싶다. R&amp;D에서 가장 중요한 부분”이라며 “실패를 용인하는 문화가 없다면 성장하기 어렵고, 이는 경영진의 마인드에 달려 있다. 결국은 많은 경험과 실패가 쌓여 성과가 만들어지고, 실패하더라도 위축되지 말고 당당하게 연구하면 된다”고 답했다. 그러면서 그는 “혁신적이라고 평가받았던 과제도 처음에는 말이 안된다는 반응이 많았다. 그러나 과학적인 데이터를 탄탄하게 쌓아가면서 딜로 이어졌다”며 “결국은 상상의 나래를 펼쳐보는 게 중요하다고 생각한다”고 말했다.</p><p>한미약품의 가장 큰 R&amp;D 자산은 같이 일하는 동료들이다. 최 대표는 이전 <a href="https://www.biospectator.com/news/view/26687" rel="nofollow" target="_blank">바이오스펙테이터와의 『아웃포스트』 책</a> 발간 관련 인터뷰를 진행하면서 “한미약품을 여기까지 끌고 온 가장 큰 파워는 동료애다. 서로 신약과제를 하면서 죽일 듯 살릴 듯 토론하다가도, 위기의 순간이 오면 너나 할 것 없이 힘을 합친다. 일종의 전우애”라며 “사명감이라고 생각한다. 글로벌에서 제대로 팔리고, 사람의 생명을 구하는 약을 만들고 싶다는 생각에 기초하고 있기 때문”이라고 말했다. 임성기 회장은 "대한민국이 스위스처럼, 직지만 제약강국이 되지 말란 법이 없다"는 얘기를, 늘 가슴속에 품었다.</p><p>이러한 연구문화는 한미약품을 지켜오고 있다. 최 대표는 지난 10월 바이오스펙테이터와의 인터뷰 자리에서 어떻게 우수 인력이 유지되느냐는 질문에 “자기 신념에 가깝다”고 답했다.</p><p>그는 “일 하는게 재밌잖아요? 물론 더 좋은 곳에서 제안을 받을 수도 있다. 그런데 토양이라는 게 중요하고, 옮겨서도 같은 토양일지는 되물어봐야 할 지점"이라며 “여기서는 배울게 너무 많다. 돈이 전부는 아니다. 훌륭한 연구원은 지적 호기심이 많고, 자기에게 투자하고 실력을 늘리는 게 중요하다. 연구원은 지구상에서 아무도 모르는 걸 우리가 처음 알았을 때, 얻는 기쁨이 정말 크다”고 말했다.</p> <div>
+
+<p>&lt;저작권자 © 바이오스펙테이터 무단전재 및 재배포, AI학습 이용 금지&gt;</p>
+<p>보도자료 및 기사제보 <a href="mailto:press@bios.co.kr">press@bios.co.kr</a></p>
+</div>
+</div></div>
+                <div class="card-footer">
+                    <a href="https://www.biospectator.com/news/view/30635" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+        </section>
+        <section id="kw-3">
+            <h1 class="section-title">#GLP-1</h1>
+            
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#e6f4ea;color:#1a7a3c;border:1px solid #a8d5b5;">더바이오</span><a href="https://www.thebionews.net/news/articleView.html?idxno=31588" target="_blank">Novo Nordisk Korea wins domestic approval for ‘Ozempic 2.0 mg,’ providing additional blood sugar control option</a><span class="badge new-badge">NEW</span><span class="badge event-badge">임상3상</span></h2>
+                    <span class="date">2026-12-18 14:13</span>
+                </div>
+                <div class="card-body"><article class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<div>
+<figure data-idxno="34467" data-type="photo"><img alt="Logo of ‘Ozempic’ (semaglutide), Novo Nordisk Korea’s therapeutic agent for type 2 diabetes. (Source: Novo Nordisk Korea)" src="https://cdn.thebionews.net/news/photo/202612/31588_34467_457.jpg"/>
+<figcaption>Logo of ‘Ozempic’ (<mark><mark><mark>semaglutide</mark></mark></mark>), <mark><mark><mark>Novo Nordisk</mark></mark></mark> Korea’s therapeutic agent for type 2 diabetes. (Source: <mark><mark><mark>Novo Nordisk</mark></mark></mark> Korea)</figcaption>
+</figure>
+</div>
+<p>[by Choi, Sung Hoon] <mark><mark><mark>Novo Nordisk</mark></mark></mark> Korea has secured domestic regulatory approval for the 2.0 mg dose of ‘Ozempic (<mark><mark><mark>semaglutide</mark></mark></mark>),’ a once-weekly glucagon-like peptide-1 receptor agonist (<mark><mark>GLP-1</mark></mark>RA) for the treatment of type 2 diabetes.</p>
+<p><mark><mark><mark>Novo Nordisk</mark></mark></mark> Korea announced on December 10 that the Ministry of Food and Drug Safety (MFDS) had approved the additional 2.0 mg dose of Ozempic on December 9. Under the expanded approval, patients who have received Ozempic 1.0 mg once weekly for at least four weeks may continue treatment with a gradual dose increase to a maximum of 2.0 mg once weekly if additional glycemic control is needed.</p>
+<p>In Korea, only about two in five patients with diabetes (38.7%) maintain glycated hemoglobin (HbA1c) levels below 6.5%. As persistent hyperglycemia can increase the risk of complications, including cardiovascular and kidney disease, it is essential to set glycemic targets based on each patient’s clinical condition and consistently maintain glucose levels within those targets.</p>
+<p>The approval was based on findings from the Phase 3 ‘SUSTAIN FORTE’ clinical trial involving adults with type 2 diabetes whose blood glucose levels were inadequately controlled with metformin alone or in combination with a sulfonylurea. HbA1c levels decreased from baseline by 2.2 percentage points in the Ozempic 2.0 mg group and 1.9 percentage points in the 1.0 mg group. The 2.0 mg dose demonstrated a statistically significant additional reduction in HbA1c compared with the 1.0 mg dose (estimated treatment difference [ETD] −0.23, 95% confidence interval [CI] −0.36 to −0.11, p=0.0003). Both groups showed similar safety profiles, with gastrointestinal events being the most frequently reported adverse events.</p>
+<p>Conversely, Ozempic 1.0 mg remains the first and only once-weekly <mark><mark>GLP-1</mark></mark>RA in Korea approved for glycemic control in adults with type 2 diabetes, as well as for reducing the risk of major adverse cardiovascular events (MACE) and complications associated with chronic kidney disease (CKD). On April 28, 2022, the MFDS approved Ozempic for glycemic control in adults with inadequately controlled type 2 diabetes and for reducing the risk of MACE in adults with established cardiovascular disease. On August 28, 2025, its indications were expanded to include reducing the risk of sustained decline in estimated glomerular filtration rate (eGFR), progression to end-stage renal disease, and cardiovascular death in adults with CKD.</p>
+<p>“More than 28 million patients worldwide use Ozempic, which has helped broaden diabetes treatment options beyond glycemic control to include cardiovascular and kidney risk reduction. Building on these achievements, the approval of Ozempic 2.0 mg offers a new treatment option for patients who require additional glycemic control and reaffirms <mark><mark><mark>Novo Nordisk</mark></mark></mark>’s commitment to diabetes care,” said Kasper Roseeuw Poulsen, General Manager of <mark><mark><mark>Novo Nordisk</mark></mark></mark> Korea. </p> </article></div>
+                <div class="card-footer">
+                    <a href="https://www.thebionews.net/news/articleView.html?idxno=31588" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+        </section>
+        <section id="kw-4">
+            <h1 class="section-title">#PG-102</h1>
+            
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#e6f4ea;color:#1a7a3c;border:1px solid #a8d5b5;">더바이오</span><a href="https://www.thebionews.net/news/articleView.html?idxno=31583" target="_blank">프로젠, 바이넥스와 ‘PG-102’ 제조 협력…韓·中 생산 거점 구축 추진</a><span class="badge new-badge">NEW</span><span class="badge event-badge">임상2상</span><span class="badge event-badge">IND</span><span class="badge event-badge">식약처승인</span><span class="badge event-badge">기술이전</span></h2>
+                    <span class="date">2026-12-18 13:39</span>
+                </div>
+                <div class="card-body"><article class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<div>
+<figure data-idxno="34450" data-type="photo"><img alt="출처 : 프로젠" src="https://cdn.thebionews.net/news/photo/202612/31583_34450_3135.png"/>
+<figcaption>김종균(왼쪽) 프로젠 대표와 조진섭 바이넥스 전무가 <mark><mark>PG-102</mark></mark> 글로벌 상업화를 위한 제조 협력 MOU 체결식을 가진 뒤 기념촬영을 하고 있다. (출처 : 프로젠)</figcaption>
+</figure>
+</div>
+<p>[더바이오 유수인 기자] 프로젠은 바이오의약품 위탁개발생산(CDMO) 전문기업 바이넥스와 <mark><mark>GLP-1</mark></mark>/GLP-2 이중작용제 후보물질 ‘<mark><mark>PG-102</mark></mark>(개발코드명)’의 글로벌 상업화를 위한 전략적 제조 협력 업무협약(MOU)을 체결했다고 18일 밝혔다. </p>
+<p>이번 협약은 프로젠의 혁신 신약 연구개발 역량과 바이넥스의 바이오의약품 공정개발 및 상업화 역량을 결합해 <mark><mark>PG-102</mark></mark>의 후속 임상개발부터 품목허가, 글로벌 상업화에 이르는 전주기 제조·공급 기반을 구축하기 위해 추진됐다.</p>
+<p>프로젠은 <mark><mark>PG-102</mark></mark> 개발 초기부터 생산성과 경제성을 동시에 고려한 화학·제조·품질관리(CMC) 전략을 추진해 왔다. 삼성바이오로직스와 함께 개발한 세포주를 기반으로 200ℓ 규모의 초기 생산공정 개발을 완료한 이후, 중국 티제이바이오파마(TJ Biopharma)와의 협력을 통해 주요 원부자재와 생산공정을 최적화하여 500ℓ 규모에서 7g/ℓ 이상의 생산성을 확보하며 40% 이상의 제조원가 절감을 달성한 바 있다.</p>
+<p>프로젠은 이번 협약을 통해 <mark><mark>PG-102</mark></mark>의 제조원가 경쟁력을 바이넥스 오송공장으로 확장하고, 한·중 2개국 제조 협력 체계를 구축함으로써 글로벌 공급망 다변화와 안정적인 생산·공급 체계를 확보할 계획이다.</p>
+<p>양사는 상업화 공정 확립 및 생산 규모 확대, 공정 밸리데이션, 국내외 품목허가 대응, 후속 임상시험용 및 상업용 의약품 원액의 GMP 제조·공급 등에 협력할 예정이다. 특히 글로벌 파트너의 기술실사(Due Diligence) 대응과 기술이전에 필요한 제조·CMC 관련 기술 지원까지 협력 범위에 포함된다.</p>
+<p>한편 프로젠은 최근 제2형 당뇨병 환자 150명을 대상으로 <mark><mark>PG-102</mark></mark>의 유효성과 안전성을 <mark>세마글루타이드</mark>와 비교 평가하는 임상 2상 임상시험계획(IND)을 식품의약품안전처에 제출했다.</p>
+<p>김종균 프로젠 대표는 “글로벌 신약의 경쟁력은 임상적 차별성뿐 아니라 제조 경제성과 안정적인 공급 역량에서 비롯된다”며, “바이넥스와의 협력을 통해 <mark><mark>PG-102</mark></mark>의 글로벌 기술이전 및 상업화를 뒷받침할 제조 경쟁력을 강화해 나가겠다”고 말했다.</p>
+<p>이혁종 바이넥스 대표는 “바이넥스의 바이오의약품 공정개발 및 GMP 제조 역량을 바탕으로 <mark><mark>PG-102</mark></mark>의 성공적인 글로벌 사업화를 위한 전략적 제조 파트너로서 역할을 다하겠다”고 밝혔다. </p> </article></div>
+                <div class="card-footer">
+                    <a href="https://www.thebionews.net/news/articleView.html?idxno=31583" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#fff3e0;color:#7a3e00;border:1px solid #ffcc80;">바이오타임즈</span><a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37089" target="_blank">프로젠, 바이넥스와 PG-102 생산 협력…한·중 제조 거점 구축 추진</a><span class="badge new-badge">NEW</span><span class="badge event-badge">임상2상</span><span class="badge event-badge">식약처승인</span><span class="badge event-badge">기술이전</span></h2>
+                    <span class="date">2026-12-18</span>
+                </div>
+                <div class="card-body"><div class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<h2>후속 임상부터 허가·상업화까지 제조 협력…오송공장 활용해 생산 기반 확대<br/>
+중국서 500L 생산공정·7g/L 생산성 확보…글로벌 공급망 다변화 추진</h2><div>
+<figure data-idxno="48649" data-type="photo"><div>
+<img alt="프로젠과 바이넥스는 12/18(금) PG-102 글로벌 상업화를 위한 제조 협력 MOU 체결식을 가졌다(사진=프로젠)" src="https://cdn.biotimes.co.kr/news/photo/202612/37089_48649_655.png"/></div>
+<figcaption>프로젠과 바이넥스는 12/18(금) <mark><mark>PG-102</mark></mark> 글로벌 상업화를 위한 제조 협력 MOU 체결식을 가졌다(사진=프로젠)</figcaption>
+</figure>
+</div>
+<p>[바이오타임즈] 프로젠이 바이오의약품 위탁개발생산(CDMO) 기업 바이넥스와 손잡고 <mark><mark>GLP-1</mark></mark>·GLP-2 이중작용제 ‘<mark><mark>PG-102</mark></mark>’의 글로벌 상업화를 위한 제조 협력 체계 구축에 나선다. 후속 임상시험용 의약품 생산부터 품목허가와 상업용 제품 공급까지 제조 전반의 협력을 추진하고, 한국과 중국을 연계한 생산 거점을 확보한다는 전략이다.</p>
+<p>프로젠(대표 김종균·이병화)은 바이넥스(대표 이혁종)와 <mark><mark>PG-102</mark></mark>의 글로벌 상업화를 위한 전략적 제조 협력 업무협약(MOU)을 체결했다고 18일 밝혔다. 협약식에는 양사 주요 관계자가 참석했다.</p>
+<p>이번 협약은 프로젠의 신약 연구개발 역량과 바이넥스의 바이오의약품 공정개발 및 GMP 제조 역량을 결합해 <mark><mark>PG-102</mark></mark>의 후속 임상개발부터 허가, 글로벌 상업화에 필요한 제조·공급 기반을 마련하기 위해 추진됐다.</p>
+<p>프로젠은 <mark><mark>PG-102</mark></mark> 개발 초기부터 제조공정의 생산성과 경제성을 고려한 CMC(Chemistry, Manufacturing and Controls) 전략을 수립해 왔다. 삼성바이오로직스와 공동 개발한 세포주를 기반으로 200L 규모의 초기 생산공정 개발을 마쳤으며, 이후 중국 티제이바이오파마(TJ Biopharma)와 협력해 원부자재와 생산공정을 최적화했다.</p>
+<p>회사는 이 과정을 통해 500L 규모에서 7g/L 이상의 생산성을 확보하고 제조원가를 40% 이상 절감했다고 설명했다. 이번 바이넥스와의 협력은 이러한 제조 경쟁력을 국내 생산시설로 확대하기 위한 후속 단계다.</p>
+<p>양사는 바이넥스 오송공장을 활용해 <mark><mark>PG-102</mark></mark>의 상업화 공정을 확립하고 생산 규모를 확대하는 방안을 추진한다. 공정 밸리데이션과 국내외 품목허가 대응, 후속 임상시험용 및 상업용 의약품 원액의 GMP 제조·공급도 협력 범위에 포함됐다. 글로벌 파트너사의 기술실사에 대응하고 기술이전에 필요한 제조·CMC 관련 자료와 기술을 지원하는 방안도 논의한다.</p>
+<p>프로젠은 중국 생산 협력 경험에 바이넥스의 국내 제조 역량을 더해 한·중 생산 체계를 구축한다는 계획이다. 이를 통해 특정 지역에 대한 생산 의존도를 낮추고 글로벌 시장 진출 과정에서 공급 안정성과 제조 유연성을 확보한다는 구상이다. 다만 이번 협약은 MOU 단계로, 실제 생산시설별 역할과 생산 규모, 상업 생산 개시 시점 등은 향후 협의를 통해 구체화될 전망이다.</p>
+<p><mark><mark>PG-102</mark></mark>는 <mark><mark>GLP-1</mark></mark>과 GLP-2 수용체에 동시에 작용하도록 개발 중인 후보물질이다. 프로젠은 최근 제2형 당뇨병 환자 150명을 대상으로 <mark><mark>PG-102</mark></mark>의 유효성과 안전성을 <mark>세마글루타이드</mark>와 비교 평가하는 임상 2상 시험계획(IND)을 식품의약품안전처에 제출했다. 임상 2상에서는 후보물질의 임상적 유효성과 안전성을 평가할 예정이다.</p>
+<p>김종균 프로젠 대표는 “글로벌 신약의 경쟁력은 임상적 차별성뿐 아니라 제조 경제성과 안정적인 공급 역량에서 비롯된다”며 “바이넥스와의 협력을 통해 <mark><mark>PG-102</mark></mark>의 글로벌 기술이전 및 상업화를 뒷받침할 제조 경쟁력을 강화하겠다”고 말했다.</p>
+<p>이혁종 바이넥스 대표는 “바이넥스의 바이오의약품 공정개발 및 GMP 제조 역량을 바탕으로 <mark><mark>PG-102</mark></mark>의 성공적인 글로벌 사업화를 위한 전략적 제조 파트너로서 역할을 다하겠다”고 밝혔다.</p>
+<p>[바이오타임즈=정민구 기자] <a href="mailto://news@biotimes.co.kr">news@biotimes.co.kr</a></p>
+
+
+
+
+
+
+
+
+ </div></div>
+                <div class="card-footer">
+                    <a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37089" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+        </section>
+        <section id="kw-5">
+            <h1 class="section-title">#CAGRISEMA</h1>
+            
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#e6f4ea;color:#1a7a3c;border:1px solid #a8d5b5;">더바이오</span><a href="https://www.thebionews.net/news/articleView.html?idxno=31577" target="_blank">노보 ‘카그리세마’, 美 FDA 허가…비만 치료제 시장 ‘아밀린 복합제’ 시대 개막</a><span class="badge new-badge">NEW</span><span class="badge event-badge">식약처승인</span></h2>
+                    <span class="date">2026-12-18 10:53</span>
+                </div>
+                <div class="card-body"><article class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<div>
+<figure data-idxno="34445" data-type="photo"><img alt="출처 : 노보노디스크" src="https://cdn.thebionews.net/news/photo/202612/31577_34445_4015.jpg"/>
+<figcaption>출처 : <mark>노보노디스크</mark></figcaption>
+</figure>
+</div>
+<p>[더바이오 성재준 기자] 다국적 제약사 <mark>노보노디스크</mark>(<mark><mark><mark>Novo Nordisk</mark></mark></mark>, 이하 노보)가 세계 최초의 글루카곤 유사 펩타이드-1(<mark><mark>GLP-1</mark></mark>)·<mark>아밀린</mark>(<mark><mark><mark>amylin</mark></mark></mark>) 복합 비만 치료제에 대한 미국 품목허가를 획득했다. <mark><mark>GLP-1</mark></mark> 기반 치료제가 주도해 온 글로벌 비만 치료제 시장에 <mark>아밀린</mark> 기반 복합제 시대가 본격적으로 열린 것이다. 서로 다른 작용기전을 결합해 체중 감량 효과를 높이는 차세대 비만 치료제 개발 경쟁에도 속도가 붙을 전망이다.</p>
+<p>노보는 17일(현지시간) 미국 식품의약국(FDA)이 주 1회 피하주사(SC) 제형의 비만 치료제 ‘글렘웨이(Glemway, 개발명 <mark>카그리세마</mark>)’를 승인했다고 발표했다. 글렘웨이는 기존 비만 치료제 ‘<mark>위고비</mark>(Wegovy, 성분 세마글루티드)’의 주성분인 <mark><mark>GLP-1</mark></mark> 수용체 작용제 세마글루티드와 신규 <mark>아밀린</mark> 유사체인 카그릴린타이드(cagrilintide)를 결합한 고정용량 복합제다.</p>
+<p><strong>◇68주간 평균 22.7% 체중 감량…환자 약 4명 중 1명 30% 이상 감량</strong></p>
+<p>이번 허가는 <mark>카그리세마</mark>의 임상3상(REDEFINE) 프로그램 결과를 기반으로 이뤄졌다. 대표 임상3상인 REDEFINE 1은 제2형 당뇨병이 없는 비만 또는 체중 관련 동반질환을 1개 이상 가진 과체중 성인 환자 3417명을 대상으로 68주간 <mark>카그리세마</mark>의 유효성과 안전성을 평가한 연구다.</p>
+<p>임상 결과 모든 환자가 계획대로 치료를 지속했다고 가정한 분석에서 <mark>카그리세마</mark> 투여군(세마글루티드·카그릴린타이드 각각 최대 2.4㎎)의 평균 체중 감량률은 22.7%로 위약군(2.3%)을 크게 웃돌았다. 체중을 20% 이상 감량한 환자의 비율은 각각 60.2%와 1.7%, 30% 이상 감량한 환자의 비율은 각각 23.1%와 0.4%였다.</p>
+<p>저용량의 유효성과 안전성을 평가한 별도의 68주 임상3상(REDEFINE 9)에서도 두 성분을 각각 1.7㎎씩 투여한 환자군과 1.0㎎씩 투여한 환자군의 평균 체중 감량률은 각각 20.7%와 21.0%로 나타났다. 통합 위약군의 체중 감량률은 2.0%였다. 다만 두 임상은 용량별 상대적인 유효성을 입증한 것은 아니다.</p>
+<p>노보에 따르면 <mark>카그리세마</mark>는 전체 REDEFINE 임상 프로그램에서 기존 <mark><mark>GLP-1</mark></mark> 수용체 작용제 계열과 일관된 안전성 및 내약성 프로파일을 보였다.</p>
+<p><strong>◇비만 치료제 최초 신체 기능 개선 효과 허가사항에 반영</strong></p>
+<p>글렘웨이는 체중 감량뿐 아니라 신체 기능 개선 효과가 허가사항에 명시된 최초의 비만 치료제라는 점에서도 의미가 있다.</p>
+<p>REDEFINE 1 연구에서 체중이 삶의 질에 미치는 영향을 평가하는 지표(IWQOL-Lite-CT)의 신체 기능 점수 개선 폭은 <mark>카그리세마</mark> 투여군이 26.9점으로 위약군(14.1점)의 약 2배에 달했다. 해당 지표는 0~100점으로 평가되며, 점수가 높을수록 신체 기능이 양호하다는 것을 의미한다.</p>
+<p>또 글렘웨이의 허가사항에는 세마글루티드의 주요 심혈관계 이상사건(MACE) 발생 위험 감소 적응증과 이를 뒷받침하는 임상3상(SELECT) 결과도 포함됐다. 다만 복합제인 글렘웨이 자체의 주요 심혈관계 이상사건 발생 위험 감소 효과는 아직 입증되지 않았다.</p>
+<p><strong>◇상호보완적 작용기전 결합…내년 1월 초 미국 출시</strong></p>
+<p><mark><mark>GLP-1</mark></mark>과 <mark>아밀린</mark>은 모두 식욕 조절과 심혈관·대사 건강에 관여하는 펩타이드 호르몬이다. 노보는 서로 다른 상호보완적 작용기전을 단일 제제에 결합해 비만 치료에 대한 새로운 접근법을 제시했다고 설명했다.</p>
+<p>마이크 두스다(Mike Doustdar) 노보 최고경영자(CEO)는 “<mark>위고비</mark>가 비만 치료의 새로운 시대를 열었다면 글렘웨이는 새로운 치료 경로를 열어주는 약물”이라며 “세마글루티드의 검증된 과학적 근거와 <mark>아밀린</mark> 분야의 혁신을 결합한 글렘웨이는 비만 환자에게 상당한 체중 감량과 신체 기능 개선을 동시에 달성할 수 있는 새로운 치료 선택지를 제공한다”고 말했다.</p>
+<p>노보는 내년 1월 초 자체 환자 지원 플랫폼인 ‘노보케어(NovoCare)’와 원격의료 서비스 제공업체, 소매 약국 등을 통해 미국에서 글렘웨이를 출시할 예정이다. 이와 함께 별도의 임상 프로그램(REIMAGINE)을 통해 <mark>카그리세마</mark>의 제2형 당뇨병 치료제로서의 개발도 진행 중이다.</p> </article></div>
+                <div class="card-footer">
+                    <a href="https://www.thebionews.net/news/articleView.html?idxno=31577" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#fff3e0;color:#7a3e00;border:1px solid #ffcc80;">바이오타임즈</span><a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37068" target="_blank">노보 노디스크, 비만약 글렘웨이 美 허가∙∙∙티르제파타이드 비교선 열세</a><span class="badge new-badge">NEW</span></h2>
+                    <span class="date">2026-12-18</span>
+                </div>
+                <div class="card-body"><div class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<h2>68주 체중 20.4% 감량으로 <mark>세마글루타이드</mark> 5.5%p 상회<br/>
+위장관 이상반응 증가와 심혈관 효과 미확립 한계 병존<br/>
+2027년 1월 미국 출시와 상반기 80주 3상 결과 공개 예정</h2><div>
+<figure data-idxno="48625" data-type="photo"><div>
+<img alt="                                                                         사진=AI 생성 이미지" src="https://cdn.biotimes.co.kr/news/photo/202612/37068_48625_3246.png"/></div>
+<figcaption>                                                                         사진=AI 생성 이미지</figcaption>
+</figure>
+</div>
+<p>[바이오타임즈] <mark>아밀린</mark> 유사체와 <mark><mark>GLP-1</mark></mark> 계열 약물을 한 주사에 담은 비만 치료제가 미국 허가를 받았다. 기존 <mark>세마글루타이드</mark> 단독 요법보다 감량 폭을 키웠지만, 경쟁 약물인 <mark>티르제파타이드</mark> 15mg과의 직접 비교에서는 체중 감량 효과의 비열등성을 입증하지 못했다.</p>
+<p><mark>노보 노디스크</mark>는 17일(현지시간) 미국 식품의약국(FDA)이 비만 치료제 ‘<mark>카그리세마</mark>(<mark><mark><mark>CagriSema</mark></mark></mark>)’를 제품명 ‘글렘웨이(성분명 카그릴린타이드∙<mark>세마글루타이드</mark>)’로 허가했다고 회사 공시를 통해 밝혔다. <mark>위고비</mark>(성분명 <mark>세마글루타이드</mark>) 성분 최대 2.4mg과 <mark>아밀린</mark> 유사체 카그릴린타이드 최대 2.4mg을 묶은 주 1회 피하주사 고정용량 복합제다. 회사는 <mark><mark>GLP-1</mark></mark>과 <mark>아밀린</mark> 유사체를 결합한 체중 관리 승인 약은 글렘웨이뿐이라고 설명했다.</p>
+<p>허가 대상은 비만 성인이나 체중 관련 동반질환이 1개 이상 있는 과체중 성인으로, 열량을 줄인 식단과 신체활동 증가를 병행해 체중 감량과 장기 유지에 쓴다. 미국 라벨에 따르면 카그릴린타이드는 사람 <mark>아밀린</mark>과 서열이 84% 같아 뇌의 식욕 조절 수용체인 <mark>아밀린</mark>∙칼시토닌 수용체를 자극한다. 사람 <mark><mark>GLP-1</mark></mark>과 서열이 94% 같은 <mark>세마글루타이드</mark>와 병용한 동물시험에서는 각각 단독 투여보다 체중∙지방량∙먹는 양이 더 줄었다.</p>
+<p><mark>노보 노디스크</mark> 마이크 두스트다르 대표는 “<mark>위고비</mark>는 비만 치료의 새 시대로 가는 문을 열었다. 글렘웨이는 새로운 경로를 연다”며 “<mark>세마글루타이드</mark>의 확립된 과학과 우리의 <mark>아밀린</mark> 생물학 혁신을 결합했다”고 말했다. 이어 “결국 사람들에게 중요한 것은 줄어든 체중만이 아니라 그 감량이 지속적인 건강에 어떤 의미를 갖느냐다”고 강조했다.</p>
+<p>허가 근거는 68주 3상 ‘REDEFINE 1’과 ‘REDEFINE 2’다. 당뇨병이 없는 비만∙과체중 성인 3,417명을 21대 3대 3대 7 비율로 배정한 REDEFINE 1에서 라벨 기준 68주 체중은 글렘웨이군 20.4%, <mark>세마글루타이드</mark> 단독군 14.9%, 카그릴린타이드 단독군 11.3%, 위약군 2.8% 줄었다. 글렘웨이가 <mark>세마글루타이드</mark> 단독보다 5.5%p 더 감량했다. 체중을 20% 이상 줄인 비율도 글렘웨이군 53.5%로 <mark>세마글루타이드</mark> 단독군 26.6%의 두 배 수준이었고, 위약군은 1.8%였다.</p>
+<p>분석 기준에 따라 수치 차이도 확인된다. 라벨 값은 투약을 끊거나 다른 비만 치료를 시작한 환자 자료까지 포함한 결과로, 위약 대비 차이는 17.7%p다. 2025년 8월 국제학술지 ‘뉴잉글랜드저널오브메디슨(NEJM)’ 논문도 의도 치료 원칙으로 글렘웨이 조합 20.4%, 위약 3.0% 감소를 보고했다. 반면 공시에 내세운 평균 감량률 22.7%는 전원 치료 준수를 가정한 효능 추정치로, 위약군 2.3%와 글렘웨이군 30% 이상 감량 비율 23.1%가 함께 제시됐다. 제2형 당뇨병 동반 과체중∙비만 성인 1,206명이 참여한 REDEFINE 2에서는 라벨 기준 글렘웨이군 13.9%, 위약군 3.1% 감소했다.</p>
+<p>감량 폭이 커진 만큼 이상반응 부담도 뒤따랐다. 0.25mg/0.25mg에서 4주마다 증량해 17주째부터 2.4mg/2.4mg이나 1.7mg/1.7mg으로 유지하는데, 68주 시점 최고 용량 투여 비율은 REDEFINE 1에서 57%, REDEFINE 2에서 62%였다. 두 시험 합산 메스꺼움은 글렘웨이군 52%로 위약군 12%를 크게 웃돌았고 변비 29%, 구토 26%, 설사 24%였다. 이상반응으로 투약을 영구 중단한 비율은 글렘웨이군 7%, 위약군 3%였다.</p>
+<p>REDEFINE 1에서 <mark>세마글루타이드</mark> 단독군과 비교해도 메스꺼움(55%와 44%), 피로(29%와 19%), 주사 부위 반응(12%와 3%)이 더 잦았다. 탈모는 두 시험 합산 8%, 여성에서는 12%였다. 라벨에는 설치류 갑상선 C세포 종양 관련 상자 경고가 실렸고 갑상선 수질암 병력∙가족력이나 다발성 내분비샘종 2형(MEN 2) 환자는 금기다. 급성 췌장염∙담낭질환, 저혈당, 제2형 당뇨병 환자의 당뇨망막병증, 비동맥염성 전방 허혈성 시신경병증(NAION), 전신마취 중 폐 흡인도 주의사항에 올랐으며, 글렘웨이 자체의 심혈관 위험 감소 효과는 확립되지 않았다고 명시했다.</p>
+<p>경쟁 약물과의 직접 비교에서는 목표에 미치지 못했다. <mark>노보 노디스크</mark>는 2월 23일 일라이 릴리의 <mark>티르제파타이드</mark> 15mg과 84주간 비교한 공개 라벨 3상 ‘REDEFINE 4’에서 체중 감량 비열등성을 입증하지 못했다고 공시했다. 809명이 참여한 이 시험의 감량률은 치료 준수 가정 시 <mark>카그리세마</mark> 23.0%와 <mark>티르제파타이드</mark> 25.5%, 치료 준수 무관 기준으로는 20.2%와 23.6%였다.</p>
+<p>국내에서는 미국 임상시험 등록 사이트 기준 서울대병원∙세브란스병원∙서울아산병원∙삼성서울병원 등 10개 기관이 REDEFINE 1에 참여했으나 REDEFINE 2 참여국에는 한국이 없다. 18일 기준 식품의약품안전처 의약품안전나라에서 카그릴린타이드 성분 의약품은 조회되지 않으며, <mark>위고비</mark>는 2023년 4월 국내 허가를 받았다. <mark>노보 노디스크</mark>는 2027년 1월 초 노보케어(NovoCare)와 원격진료 업체, 소매 약국을 통해 미국에서 글렘웨이를 출시하고, 2027년 상반기 80주 3상 ‘REDEFINE 11’ 결과를 공개할 계획이다.</p>
+<p>[바이오타임즈=김지수 기자] <a href="mailto://news@biotimes.co.kr">news@biotimes.co.kr</a></p>
+
+
+
+
+
+
+
+
+ </div></div>
+                <div class="card-footer">
+                    <a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37068" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+        </section>
+        <section id="kw-6">
+            <h1 class="section-title">#동아ST</h1>
+            
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#e6f4ea;color:#1a7a3c;border:1px solid #a8d5b5;">더바이오</span><a href="https://www.thebionews.net/news/articleView.html?idxno=31571" target="_blank">동아에스티, 공정거래위원회 CP 등급평가 ‘AA등급’ 획득</a><span class="badge new-badge">NEW</span></h2>
+                    <span class="date">2026-12-18 09:21</span>
+                </div>
+                <div class="card-body"><article class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<div>
+<figure data-idxno="34438" data-type="photo"><img alt="정명원(오른쪽) 동아에스티 지속가능경영실 실장과 주병기 공정거래위원회 위원장이 17일 서울 대한상공회의소에서 진행된 공정거래 자율준수제도(CP) 우수기업 평가증 수여식에서 기념사진을 촬영하고 있다. (출처 : 동아에스티)" src="https://cdn.thebionews.net/news/photo/202612/31571_34438_1539.png"/>
+<figcaption>정명원(오른쪽) <mark>동아에스티</mark> 지속가능경영실 실장과 주병기 공정거래위원회 위원장이 17일 서울 대한상공회의소에서 진행된 공정거래 자율준수제도(CP) 우수기업 평가증 수여식에서 기념사진을 촬영하고 있다. (출처 : <mark>동아에스티</mark>)</figcaption>
+</figure>
+</div>
+<p>[더바이오 최성훈 기자] <mark>동아에스티</mark>는 공정거래위원회가 주관하는 ‘2026년 공정거래 자율준수 프로그램(CP) 등급평가’에서 ‘AA등급’을 획득했다고 18일 밝혔다.</p>
+<p>CP는 공정거래 관련 법규를 준수하기 위해 기업이 자체적으로 제정해 운영하는 내부 준법 시스템 및 행동규범이다. 공정위는 CP 도입 후 1년 이상 경과한 기업을 대상으로 운영 현황과 실적 등을 종합 평가해 등급을 부여한다.</p>
+<p><mark>동아에스티</mark>는 매년 공정거래 자율준수 강화 프로그램 선포식을 열어 실천 의지를 공표하고, △CP 위험 평가 및 사전 업무 협의 제도 운영 △임직원 대상 공정거래 자율준수 교육 △공정거래 자율준수 편람 제작·배포 △내부고발 시스템 및 사업관계자 대상 ‘헬프라인(Help-Line)’ 운영 등 다양한 준법경영 활동을 이어왔다. </p>
+<p>특히 지난달에는 한국공정거래조정원의 CP 교육 지원 사업과 연계해 대표이사 및 임원을 대상으로 주요 불공정거래행위 유형과 사례 중심의 공정거래법 교육을 실시하며 리스크 대응 역량을 높였다.</p>
+<p>이 같은 노력에 힘입어 <mark>동아에스티</mark>는 지난 2024년 A등급에서 한 단계 상향된 AA등급을 획득하며 공정거래 자율준수 프로그램 운영 체계와 실천 수준의 우수성을 인정받았다.</p>
+<p><mark>동아에스티</mark> 관계자는 “이번 AA등급 획득은 경영진을 비롯한 모든 임직원이 준법과 윤리를 바탕으로 공정거래 자율준수를 실천해 온 결과”라며 “앞으로도 CP 운영 체계를 고도화하고 공정거래 자율준수 문화를 기업 경영 전반에 정착시켜 신뢰받는 기업으로 성장해 나가겠다”고 말했다.</p>
+<p>한편, <mark>동아에스티</mark>는 지난 2015년부터 공정위 CP 등급평가에 참여해 왔으며, 지난 2018년 부패방지경영시스템 국제표준 ‘ISO 37001’ 인증을 처음 획득한 뒤 지난 2024년 재인증을 받았다.</p> </article></div>
+                <div class="card-footer">
+                    <a href="https://www.thebionews.net/news/articleView.html?idxno=31571" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+            <article class="card card-today">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#fff3e0;color:#7a3e00;border:1px solid #ffcc80;">바이오타임즈</span><a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37073" target="_blank">동아에스티, 공정위 자율준수 평가서 ‘AA등급’ 획득∙∙∙직권조사 면제 혜택</a><span class="badge new-badge">NEW</span></h2>
+                    <span class="date">2026-12-18</span>
+                </div>
+                <div class="card-body"><div class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<h2>2024년 A등급서 상향…과징금 감경 등 확보<br/>
+내부고발 시스템 등 가동…준법경영 체계 강화</h2><div>
+<figure data-idxno="48630" data-type="photo"><div>
+<img src="https://cdn.biotimes.co.kr/news/photo/202612/37073_48630_423.png"/></div>
+<figcaption><mark>동아에스티</mark> 공정거래 자율준수 프로그램(CP) 등급평가 'AA등급' 획득</figcaption>
+</figure>
+</div>
+<p>[바이오타임즈] <mark>동아에스티</mark>가 공정거래 자율준수 프로그램 평가에서 우수 등급을 획득했다.</p>
+<p><mark>동아에스티</mark>는 공정거래위원회가 주관하는 ‘2026년 공정거래 자율준수 프로그램(CP) 등급평가’에서 ‘AA등급’을 획득했다고 18일 밝혔다.</p>
+<p>이는 직전 평가인 2024년 A등급에서 한 단계 상향된 결과다.</p>
+<p>CP는 기업이 공정거래 관련 법규를 준수하기 위해 자체적으로 제정해 운영하는 내부 준법 시스템이다.</p>
+<p>공정위는 CP를 도입한 지 1년이 지난 기업을 대상으로 운영 실적을 종합적으로 평가해 등급을 산정한다.</p>
+<p>평가 결과 AA등급 이상을 받은 기업은 향후 2년간 과징금 감경, 시정조치 공표명령 감경, 직권조사 면제 등의 인센티브를 받게 된다.</p>
+<p>제약업계는 과거 불법 리베이트 관행 등을 근절하고 윤리경영을 강화하기 위해 CP 등급평가와 국제표준 인증 획득에 적극적으로 나서고 있다.</p>
+<p><mark>동아에스티</mark>는 매년 CP 강화 선포식을 열어 임직원의 실천 의지를 공표하고 있다.</p>
+<p>CP 위험 평가와 사전 업무 협의 제도를 운영하며, 내부고발 시스템과 사업관계자 대상 헬프라인(Help-Line)을 가동 중이다.</p>
+<p>지난 11월에는 한국공정거래조정원의 CP 교육 지원 사업과 연계해 대표이사와 임원진을 대상으로 공정거래법 교육을 진행했다.</p>
+<p>주요 불공정거래행위 유형과 실제 사례를 중심으로 경영진의 법규 이해도를 높이고 리스크 대응 역량을 강화했다는 것이 회사 측의 설명이다.</p>
+<p>이 회사는 2015년부터 공정위 CP 등급평가에 참여하며 준법경영 기반을 다져왔다.</p>
+<p>2018년에는 부패방지경영시스템 국제표준인 ‘ISO 37001’ 인증을 처음 획득했으며, 2024년 재인증을 받았다.</p>
+<p><mark>동아에스티</mark> 관계자는 “이번 AA등급 획득은 경영진을 비롯한 모든 임직원이 준법과 윤리를 바탕으로 공정거래 자율준수를 실천해 온 결과”라고 말했다.</p>
+<p>이어 “앞으로도 CP 운영 체계를 고도화하고 공정거래 자율준수 문화를 기업 경영 전반에 정착시켜 신뢰받는 기업으로 성장해 나가겠다”라고 덧붙였다.</p>
+<p>[바이오타임즈=정민아 기자] <a href="mailto://news@biotimes.co.kr">news@biotimes.co.kr</a></p>
+
+
+
+
+
+
+
+
+ </div></div>
+                <div class="card-footer">
+                    <a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37073" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+        </section>
+        <section id="kw-7">
+            <h1 class="section-title">#RESMETIROM</h1>
+            
+            <article class="card card-old">
+                <div class="card-header">
+                    
+                    <h2><span class="badge" style="background:#fff3e0;color:#7a3e00;border:1px solid #ffcc80;">바이오타임즈</span><a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37038" target="_blank">로킷헬스케어, 장수유전자 한·미 특허 출원···MASH 치료제 개발 뛰어든다</a><span class="badge event-badge">기술이전</span></h2>
+                    <span class="date">2026-12-17</span>
+                </div>
+                <div class="card-body"><div class="article-veiw-body view-page" id="article-view-content-div" itemprop="articleBody">
+<h2>SIRT 단백질 잔존율 4배 높인 기술 확보<br/>
+MASH 등 다장기 노화 질환으로 적응증 확대</h2><div>
+<figure data-idxno="48590" data-type="photo"><div>
+<img src="https://cdn.biotimes.co.kr/news/photo/202612/37038_48590_612.jpg"/></div>
+<figcaption></figcaption>
+</figure>
+</div>
+<p>[바이오타임즈] 로킷헬스케어가 자회사 로킷제노믹스와 함께 장수유전자로 불리는 ‘시르투인(SIRT)’ 변이체 특허를 출원하며 대사이상 관련 지방간염(MASH) 치료제 개발에 나선다.</p>
+<p>로킷헬스케어는 차세대 노화 조절 단백질인 시르투인 계열 변이체를 활용한 간질환 치료 및 역노화 플랫폼 기술에 대해 한국과 미국에서 총 7건의 특허 출원을 완료했다고 17일 밝혔다.</p>
+<p>이번 특허의 첫 핵심 적응증은 간경변 직전 단계인 중등도·중증 섬유화 환자를 표적으로 하는 MASH다.</p>
+<p>MASH는 2024년 마드리갈 파마슈티컬스(Madrigal Pharmaceuticals)의 ‘<mark>레즈디프라</mark>’가 미국 식품의약국(FDA) 승인을 받으며 시장이 열린 분야다. 최근 로슈 등 다국적 제약사들의 대규모 투자와 기술 확보 경쟁이 치열해지고 있다.</p>
+<p>시르투인은 노화와 염증 조절에 관여하는 핵심 단백질군으로 꼽힌다. 하지만 인체 내에서 단백질 안정성과 기능 유지 시간이 짧아 실제 임상 적용에는 한계가 있다는 지적을 받아왔다.</p>
+<p>로킷제노믹스는 시르투인 단백질에 구조적 변이를 도입해 안정성을 높이는 방식으로 이 문제를 풀었다. 회사 자체 검증 결과, 해당 변이체는 정상형 대비 4배 이상 높은 단백질 잔존 수준을 나타냈다.</p>
+<p>효능 신호도 확인했다. 간세포를 활용한 MASH 질병 모델 실험 결과, 특정 실험 조건에서 변이체의 지방 축적 지표 감소율이 정상형 대비 최대 10배 이상을 기록한 것으로 나타났다.</p>
+<p>회사는 이를 기반으로 차세대 신약 후보물질 ‘RKG-101’의 핵심 기술을 확보했다. 향후 자사의 3D 바이오프린팅 기술 등을 접목해 피부, 신장, 연골 등 다양한 장기의 노화 관련 질환으로 적응증을 확대할 계획이다.</p>
+<p>로킷헬스케어 관계자는 “이번 한·미 원천특허 출원은 SIRT 단백질의 안정성과 지속성 한계를 기술적으로 극복하고 MASH를 비롯한 난치성 노화 질환 치료의 새로운 가능성을 제시한 성과”라며 “글로벌 기술이전을 추진해 기업가치를 한 단계 끌어올리겠다”라고 말했다.</p>
+<p>[바이오타임즈=정민구 기자] <a href="mailto://news@biotimes.co.kr">news@biotimes.co.kr</a></p>
+
+
+
+
+
+
+
+
+ </div></div>
+                <div class="card-footer">
+                    <a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37038" target="_blank">원문 보기 &rarr;</a>
+                </div>
+            </article>
+        </section>
+</div>
+<div id="competitor">
+        <div style="max-width:900px;margin:0 auto;padding:24px 20px;font-family:'Malgun Gothic',sans-serif;">
+          <div style="font-size:13px;color:#888;margin-bottom:8px;">▼ 경쟁동향 추가 기사 (GLP-1, 비만, MASH 경쟁사, AI 요약)</div>
+          <h1 style="font-size:20px;color:#1a3a5c;border-left:5px solid #c05600;padding-left:12px;margin-bottom:16px;">#경쟁동향 (2건)</h1>
+          
+                <div style="background:#fff;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin-bottom:16px;">
+                  <div style="padding:12px 20px 8px;border-bottom:1px solid #eee;">
+                    <div style="font-size:16px;line-height:1.5;">
+                      <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE84UElEaWZUU3hMWjVnWW56ZGU0WFp5QlhNbG5JZ3FOOUlVWS1NVEJyYWR5eGFETmpzX05LZXN6eDBpdDdyRUdvRlI5ME9PMkkwQzVHUTM5dGd1bFdkTXpfckgtWUJEVGlQeU1zeNIBcEFVX3lxTE5IVnhXNW5pSndvVkZOY2xPY1BNMkpaVjI3bngxSGg4bko2RmZldm9WM1NJLU9jOVhLSElseWUwRTJQY1dxaTBHdmtZdEdnTDJycnVsVk9RWkRmd0dSVnUxcUhkNXBoM0NxUVU2QnFuQUY?oc=5" target="_blank" style="color:#1a3a5c;text-decoration:none;">한미약품약품 비만 치료제 &#x27;에페&#x27;(에페글레나타이드) 64주 체중 10.6% 감소, 감소 체중의 72%가 체지방</a>
+                    </div>
+                    <span style="font-size:12px;color:#888;margin-top:4px;display:block;">더바이오 &nbsp;|&nbsp; 2026-12-17</span>
+                  </div>
+                  <div style="padding:12px 20px;font-size:14px;line-height:1.8;color:#333;">한미약품약품의 비만 치료제 에페(에페글레나타이드)가 64주 시점 체중 10.6% 감소를 보였고, 줄어든 체중의 72%가 체지방이라는 결과가 공개됐다. 본문 확보에 실패해 헤드라인 기준으로만 정리했다.
+                    <div style="margin-top:6px;color:#666;font-size:13px;">→ 국내 경쟁사의 GLP-1 단일작용제 비만 데이터로, 체중감소 폭과 체지방 비중을 DA-1726(GLP-1R/GCGR 이중작용제) 결과와 비교할 수 있는 국내 벤치마크다.</div>
+                  </div>
+                </div>
+                <div style="background:#fff;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin-bottom:16px;">
+                  <div style="padding:12px 20px 8px;border-bottom:1px solid #eee;">
+                    <div style="font-size:16px;line-height:1.5;">
+                      <a href="https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/" target="_blank" style="color:#1a3a5c;text-decoration:none;">질랜드 파마, 비만 임상시험 중단</a>
+                    </div>
+                    <span style="font-size:12px;color:#888;margin-top:4px;display:block;">Endpoints News &nbsp;|&nbsp; 2026-12-17</span>
+                  </div>
+                  <div style="padding:12px 20px;font-size:14px;line-height:1.8;color:#333;">Endpoints News 데일리 브리핑이 질랜드 파마(Zealand Pharma)의 비만 임상시험 중단을 전했다. 본문 발췌에는 중단된 물질명, 임상 단계, 사유가 없다.
+                    <div style="margin-top:6px;color:#666;font-size:13px;">→ 감시 대상인 질랜드 파마의 비만 임상이 중단된 소식이라 아밀린 등 비만 파이프라인 리스크를 확인할 필요가 있으나, 대상 물질은 원문에서 확인해야 한다.</div>
+                  </div>
+                </div>
+        </div></div>
+</body>
+</html>
